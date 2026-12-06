@@ -1,0 +1,47 @@
+{
+  "name": "bb-plugin-open-on",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Command palette commands that open the current repository, branch, file or pull request on GitHub, GitLab, Bitbucket, Codeberg, Azure DevOps and other git hosts.",
+  "keywords": [
+    "bb-plugin"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andyshinn/bb-plugin-open-on.git"
+  },
+  "engines": {
+    "bb": ">=0.51",
+    "bbPluginSdk": ">=0.6.216"
+  },
+  "scripts": {
+    "build": "bb plugin build",
+    "typecheck": "tsc",
+    "test": "node --test --experimental-strip-types test/*.test.ts"
+  },
+  "bb": {
+    "name": "Open On",
+    "description": "Open the current repository, branch, file or pull request on GitHub, GitLab, Bitbucket, Codeberg, Azure DevOps and other git hosts from the command palette.",
+    "branding": {
+      "icon": "ExternalLink"
+    },
+    "server": "./server.ts",
+    "host": "./host.ts",
+    "app": "./app.tsx"
+  },
+  "bbMarketplace": {},
+  "dependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "hono": "^4.13.23",
+    "sonner": "^1.7.4",
+    "typescript": "^5.7.0"
+  }
+}
