@@ -45,6 +45,9 @@
     "secondaryCategories": [
       "code-and-reviews",
       "command-line"
+    ],
+    "screenshots": [
+      "./screenshots/command-palette.png"
     ]
   },
   "dependencies": {
