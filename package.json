@@ -4,7 +4,17 @@
   "type": "module",
   "description": "Command palette commands that open the current repository, branch, file or pull request on GitHub, GitLab, Bitbucket, Codeberg, Azure DevOps and other git hosts.",
   "keywords": [
-    "bb-plugin"
+    "bb-plugin",
+    "github",
+    "gitlab",
+    "bitbucket",
+    "azure-devops",
+    "codeberg",
+    "git",
+    "pull-request",
+    "merge-request",
+    "command-palette",
+    "permalink"
   ],
   "license": "MIT",
   "repository": {
@@ -22,7 +32,7 @@
   },
   "bb": {
     "name": "Open On",
-    "description": "Open the current repository, branch, file or pull request on GitHub, GitLab, Bitbucket, Codeberg, Azure DevOps and other git hosts from the command palette.",
+    "description": "Open the repo, branch, file or pull request on GitHub, GitLab, Bitbucket and 6 other git hosts from the command palette.",
     "branding": {
       "icon": "ExternalLink"
     },
@@ -30,7 +40,13 @@
     "host": "./host.ts",
     "app": "./app.tsx"
   },
-  "bbMarketplace": {},
+  "bbMarketplace": {
+    "category": "utilities",
+    "secondaryCategories": [
+      "code-and-reviews",
+      "command-line"
+    ]
+  },
   "dependencies": {
     "@get-bb/plugin-sdk": "0.6.216",
     "zod": "^4.6.5"
