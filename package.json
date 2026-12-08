@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-open-on",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Command palette commands that open the current repository, branch, file or pull request on GitHub, GitLab, Bitbucket, Codeberg, Azure DevOps and other git hosts.",
   "keywords": [
