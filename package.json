@@ -47,7 +47,8 @@
       "command-line"
     ],
     "screenshots": [
-      "./screenshots/command-palette.png"
+      "./screenshots/command-palette.png",
+      "./screenshots/settings.png"
     ]
   },
   "dependencies": {
